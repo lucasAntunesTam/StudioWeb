@@ -12,9 +12,10 @@
     "maxTokens": 8192,
     "defaultEvaluationCriteria": {
       "expectedOutput": {}
-    }
+    },
+    "model": "anthropic.claude-sonnet-5"
   },
   "fileName": "llm-judge-evaluator.json",
   "createdAt": "2026-12-21T05:00:49.054Z",
-  "updatedAt": "2026-12-21T05:00:49.054Z"
+  "updatedAt": "2026-12-21T05:00:52.769Z"
 }
